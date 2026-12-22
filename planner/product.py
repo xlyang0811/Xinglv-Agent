@@ -457,7 +457,9 @@ async def make(s,log,step):
     elif s.get("tool")=="adjust_day":
         days=adjust_day(n,policy,old,s["args"])
     else:
-        days=await asyncio.to_thread(solve,n,policy,points,proposal,old,change,log,bool(stay) or s.get("tool")=="reroute",bool(target and not cap_only),each_day)
+        # 明确指定日期和增量时，不能把“多去两个”降为“最多多去两个”。
+        added=number(increment[1]) if old and increment and (change or each_day) and not cap_only else 0
+        days=await asyncio.to_thread(solve,n,policy,points,proposal,old,change,log,bool(stay) or s.get("tool")=="reroute",bool(target and not cap_only),each_day,added)
     if old and target and not cap_only and re.search("多|增加|加|紧凑",text):
         missing=[str(i) for i,(d,prev) in enumerate(zip(days,old["days"]),1)
                  if (not change or change==i) and len(d["places"])<=len(prev["places"])]

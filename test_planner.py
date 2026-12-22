@@ -56,6 +56,23 @@ class PlannerFlowTests(unittest.IsolatedAsyncioTestCase):
     async def test_approve(self):
         await self.run_review(True)
 
+    async def test_exact_extra_stops(self):
+        from planner.product import make,catalog
+        needs=engine.Needs(city="成都",start="2030-06-12",days=1,preference="看大熊猫")
+        places=[catalog("成都")[0][k] for k in ("文殊院","成都动物园","熊猫基地")]
+        # 其他日期已安排的地点不能复用。原排序会选得分较高的四站方案。
+        policy=dict(windows={},pins={},exclude=["四川博物院","杜甫草堂","宽窄巷子","人民公园","武侯祠","锦里","金沙遗址博物馆"],people=1,rooms=1)
+        old=dict(needs=needs.model_dump(mode="json"),constraints=policy,days=[dict(date=str(needs.start),places=places)])
+        request=dict(text="第一天想多去两个景点",old=old)
+        result=await make(request,[],lambda _:None)
+        names={p["name"] for p in result["days"][0]["places"]}
+        self.assertEqual(len(names),5)
+        self.assertTrue(all(p["name"] in names for p in places))
+        policy["windows"]={"1":{"end":"16:00"}}
+        with self.assertRaisesRegex(ValueError,"增加2个景点"):
+            await make(request,[],lambda _:None)
+        self.assertEqual(len(old["days"][0]["places"]),3)
+
     def test_hotel_departure_requires_consent(self):
         from planner.product import recommend_hotels
         trip=dict(needs=dict(city="成都",days=3),constraints=dict(windows={}))

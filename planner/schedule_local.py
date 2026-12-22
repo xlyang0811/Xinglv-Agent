@@ -195,7 +195,7 @@ def nearby_options(n,policy,days,poi,i):
             if name not in best or score>best[name][0]:best[name]=(score,draft)
     return [(name,best[name][1]) for name in sorted(best,key=lambda k:-best[k][0])[:3] if best[name][0]>0]
 
-def solve(n,policy,poi,proposal,old,change,log,reroute=False,more=False,each_day=False):
+def solve(n,policy,poi,proposal,old,change,log,reroute=False,more=False,each_day=False,added=0):
     # 未要求修改的日期不进入求解器，确保原样保留。
     prev=old.get("days",[])
     fixed={i:d for i,d in enumerate(prev) if (change and i+1!=change) or d["date"] in old.get("locked_dates",[])}
@@ -269,6 +269,7 @@ def solve(n,policy,poi,proposal,old,change,log,reroute=False,more=False,each_day
         prior_stays={r["label"]:r["end"]-r["start"] for r in prev[i]["timeline"] if r["kind"]=="游览"} if reroute else None
         cap=policy.get("counts",{}).get(str(i+1),min(6,n.limit))
         for count in ([len(before)] if reroute else range(1,cap+1)):
+            if added and count!=len(before)+added:continue
             # “每天都多去”是逐日要求，不能用某一天多排两站抵消另一天零增长。
             if each_day and count<=len(before):continue
             if len(forced)>count:continue
@@ -331,6 +332,7 @@ def solve(n,policy,poi,proposal,old,change,log,reroute=False,more=False,each_day
                 options.append((score,frozenset(seq),day))
         log.append(dict(name="排程复核",stage=f"第{i+1}天",hits=len(options),reason=str(dict(reasons))))
         if not options:
+            if added:raise ValueError(f"第{i+1}天暂未找到能保留原景点并增加{added}个景点的安排。请减少新增数量或放宽时间，原行程已保留。")
             if each_day:raise ValueError(f"第{i+1}天无法在保留原景点的同时继续加站，原行程已保留。请放宽时间或单独调整其他天。")
             detail="、".join(k for k,_ in reasons.most_common(3)) or "指定地点数量冲突"
             raise ValueError(f"第{i+1}天没有通过校验的组合（{detail}）。请检查必去点、时间、交通方式或餐次。")
