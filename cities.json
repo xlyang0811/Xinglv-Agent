@@ -1,0 +1,398 @@
+{
+  "北京": {
+    "folder": "beijing",
+    "files": {
+      "attractions/attractions.csv": "ed0d3da4e9e7b5151f134b1226cd7ecf71132e2ee808f61c5b8e39baa2c281be",
+      "locations/locations_coords.csv": "38e57c3e5999f8cfb2d6396c6b688ff54d1784a3481915ec53d7ebeed07661a9",
+      "subway/subway.json": "1178a2845705e8f0d651a53ad4e5b23b6af9283d268f0b5f5e8486a753fc8bd2",
+      "hotels/hotels.csv": "d2d259ccaf8a4c9672bfd286175d00f7953da3457cd42fc027733153fe2dddbc",
+      "transportation/distance_matrix.csv": "2cf6be0e109384ed700a38929b98e55ff73c949fac69f2be2177c0a21de73882"
+    }
+  },
+  "长春": {
+    "folder": "changchun",
+    "files": {
+      "attractions/attractions.csv": "ae015dae016a226e5bc08fc1ef214b91388046d044fc506f60fe73493487626a",
+      "locations/locations_coords.csv": "0da81d6ee923fce7420fbfb5417ca1d0cd47da7a6f7a5be2d9787bbc6e10b2af",
+      "subway/subway.json": "8b747af97fedb0aede5cb6a24d0a25b983f6399de2e37c89ff7d3aacc7450dc3",
+      "hotels/hotels.csv": "bc6b61a16f69138cd033dfd002a552250b592012bcab83ee18403bcba50af9a1",
+      "transportation/distance_matrix.csv": "8cbb43ab089efca8d94a8c2568ca5081b8c0e2dbc71b2b4706fa144af63ffd69"
+    }
+  },
+  "长沙": {
+    "folder": "changsha",
+    "files": {
+      "attractions/attractions.csv": "017fb29551c9e040c40e6573f9218381600204b5a69ad048ce33818f432203d8",
+      "locations/locations_coords.csv": "ed6724cf87f72478296c6064327b4df96d638886463be674db2c7bd2a4203d49",
+      "subway/subway.json": "c392459ced3d51488db4a46c3cb63138c07ac036ab2bd3e68ce943778656b124",
+      "hotels/hotels.csv": "f8e86557a24169dc33b6461d5e90ed000b0500a9b3f5fcfe93a0c178d63107ca",
+      "transportation/distance_matrix.csv": "ae529c49ef2fbfc4417bfd730778cc332de945ce9eba3797f81863a7e1a4f762"
+    }
+  },
+  "成都": {
+    "folder": "chengdu",
+    "files": {
+      "attractions/attractions.csv": "825a705e8f4cd9516f6f5d5207f213e24693561d54c301690ded00d7afa1d93a",
+      "locations/locations_coords.csv": "80dd17d3434f8a61f43d81a1fce38e6d976d655b5798512f0962394dc480bc7a",
+      "subway/subway.json": "523f415056fecefb82444aae54104e355e2290c0fffdef09ec403214342d5d47",
+      "hotels/hotels.csv": "2547affa0691cf3b0cac134f805f7e392edcc544e652cef7780f66763810add2",
+      "transportation/distance_matrix.csv": "9c763d64bb77e24447e6862aa7bbd4d9fc01335bb6c7e56bd68c92184c45e224"
+    }
+  },
+  "重庆": {
+    "folder": "chongqing",
+    "files": {
+      "attractions/attractions.csv": "10ebcbf31800926b6e44a252ee341e3602e68a8362106981803bceadaa712a96",
+      "locations/locations_coords.csv": "398c4d1a193eb31c9de1089027245de8f6b2f3892de3dc473659ed5d50cc434e",
+      "subway/subway.json": "d32e551ec7e38f73d1f061a81caf31079f2c4598e81489ab30d54c4d4d94d699",
+      "hotels/hotels.csv": "ca6a8eabe40e072c036565f94a84c92f6e4ea41ddc6d162cd753f5e06a90c8b0",
+      "transportation/distance_matrix.csv": "beba301a13e26b8922d380a1fee14f4e596283997d28e8aac1ad2b08edbb51a8"
+    }
+  },
+  "大连": {
+    "folder": "dalian",
+    "files": {
+      "attractions/attractions.csv": "73ecfb7117ce350acdbc7b0967e4866e9ab21ee3cca082ffa69595383d075545",
+      "locations/locations_coords.csv": "7c567f896e95d68589cc1abfb7fde50e3915f86071e2572933d435b0927af48a",
+      "subway/subway.json": "7b85ca12b0595d1036719de965bd72f89f0d5432caacdc2a7efe49a9f1c41374",
+      "hotels/hotels.csv": "00599c67a02b4c3a9f5024fb0539f4473f9beee3afc7df9984447161f966218b",
+      "transportation/distance_matrix.csv": "0af8460d6d363649c5c48d141ae0fcd1f5ce365f50e47d34ee0cc54679ee953c"
+    }
+  },
+  "恩施": {
+    "folder": "enshi",
+    "files": {
+      "attractions/attractions.csv": "40e20b1a2d38e20877be43887e83e873034b4100cc324b4d7359cc5dbc8e75c3",
+      "locations/locations_coords.csv": "409feefceffd3e118e6cf5a7a4b585d4c4d944718e0b4a925d4d13babf57c982",
+      "hotels/hotels.csv": "4a8774452b94c43d70fd81f0b37240f40569305c814c413d55f67a0bf9570e22",
+      "transportation/distance_matrix.csv": "8a15268f4c95b15901253158f14a02b128599bd691b890d9ad3c9756ba36165e"
+    }
+  },
+  "福州": {
+    "folder": "fuzhou",
+    "files": {
+      "attractions/attractions.csv": "83119f0abab0c16a9c8eac243fba5fdf0e57e6597d0d9a35435c9e3689c60aab",
+      "locations/locations_coords.csv": "6d403b23b97fc6901bc74d5571745ca3ea45ec9e1ec65bd2fa9946081c1bcd89",
+      "subway/subway.json": "02ead6782da9e2715c88ac5d6a4c0a232e64ae5a890d2fac493cd3a732852ed5",
+      "hotels/hotels.csv": "7cda84915fba0d9ea90d4a5138d5314aa4622c476737ecbcb5a45fb1a2b7de2c",
+      "transportation/distance_matrix.csv": "3a7f24b9d4a4ac9db9b5354c2f3e43f939a066d1e80d5d3e8f6a51226ab7cc62"
+    }
+  },
+  "广州": {
+    "folder": "guangzhou",
+    "files": {
+      "attractions/attractions.csv": "ae2bd9871a4c293762dbf158b491046900b7f5cb2a9e19974ae6850c284ef122",
+      "locations/locations_coords.csv": "6b8c202e42c1df94744ec8ab01418d9f958f3717a4de5669a8343d3dee3652aa",
+      "subway/subway.json": "2dfcefb6e4f6592fee5ce8a84ff30f5076eaecca98cc73e2fcd0a6beb1cbc224",
+      "hotels/hotels.csv": "43f903a7f0a37b505834107085d83f63cb1b61c6571921d71bb0bbc75207b348",
+      "transportation/distance_matrix.csv": "e25534f4404cba448a7b3df05b510af20ea0a7279d78495bd3111bc68867b048"
+    }
+  },
+  "桂林": {
+    "folder": "guilin",
+    "files": {
+      "attractions/attractions.csv": "2f3b7c9696e0de21ea58cd1523f6b91fca4ff9d3af6ba7a5bb60278a68090017",
+      "locations/locations_coords.csv": "c3e8867766a495310828d6355d84c8a4d4a0bcf985e8c00818491c1377bb4e1c",
+      "hotels/hotels.csv": "2303ef528c1e5f34ed90890b766c9813a04f93ef1424e7e1a9dd716ff2a57a1f",
+      "transportation/distance_matrix.csv": "298a24ca6d8bb126e62206c713a38430cbb1c55c3639af1c16d4e70989a87867"
+    }
+  },
+  "贵阳": {
+    "folder": "guiyang",
+    "files": {
+      "attractions/attractions.csv": "daa6bf6e6162565f508daa75ae560f174e1b8f1d8e8ceeb4d20fb8cfcaca8d9b",
+      "locations/locations_coords.csv": "0d31eba8274a0102d5e8d15b1e0a0fbff23ae21f060877adc6b8d868f4097dce",
+      "subway/subway.json": "e3b5eb216af51aa0ee6048ca8d9d7cd8f3758af094d20adbf04b6681208fedff",
+      "hotels/hotels.csv": "ab134e81ab494508fd347285f03cae2538790bf00dd4d0f79e83acd800a33235",
+      "transportation/distance_matrix.csv": "486d4dd65f9f58c09daa2baebbd912363d5124ced63e578f4dd1613239b8e9d9"
+    }
+  },
+  "杭州": {
+    "folder": "hangzhou",
+    "files": {
+      "attractions/attractions.csv": "0d31def5da6f385e471f93eb4c4de00d843a99932ccdbdd84c882cb938bf3d92",
+      "locations/locations_coords.csv": "8cd37d833aba7012ed37134fd4d5eaaf8c007954a82ed71e2420697919b12d22",
+      "subway/subway.json": "53035126dabf8bb16a0f95e89a0eee4cb8947b5f112b011ce433437a865cae8a",
+      "hotels/hotels.csv": "644ec529a1c55526745019ea0f74d59a983c6178ca8860485e7890bf827c96f0",
+      "transportation/distance_matrix.csv": "f4c450a4b61d9aff3542dfab994b35c24b48caaa272fc89ff0bc0f292a2f1472"
+    }
+  },
+  "哈尔滨": {
+    "folder": "harbin",
+    "files": {
+      "attractions/attractions.csv": "7a3d19387d61be4e848b3783d8fca9d53766d3fb30bb56e79780a99cc1e5b8ab",
+      "locations/locations_coords.csv": "25d2f3bcd603ab5b43022e36767bc4dd0ef9c61b5f6a98fa62bf008be01d51e1",
+      "subway/subway.json": "a482ce4eda2fdf9ae4a14ae30ca89402ab99fde45f1f8639c8a474e5b641081b",
+      "hotels/hotels.csv": "3aaee58d2875b8ffb860ba931b042fac78b6bb373fa75c38ea1b305946c4ab19",
+      "transportation/distance_matrix.csv": "6f6bd2ba9d31060cdd39edb1041b7a7d8ae22316e87d896e0c8b986c20b9cf67"
+    }
+  },
+  "合肥": {
+    "folder": "hefei",
+    "files": {
+      "attractions/attractions.csv": "f2ed604a27ffe7dd4c634956ae27131ef81f03159080bf50deb5745429c2cdd2",
+      "locations/locations_coords.csv": "0ae03ab1aaba6c071bc2c77d8d3bedc25d9bc3bb08aaf6a75302f95d52f879aa",
+      "subway/subway.json": "350d1b087c4ced7e429dd342a56aa252910bcf00d355232e7de6720ecc83008e",
+      "hotels/hotels.csv": "e6a2507ddc68c75aaf29c8bf2c5bda12aaa9f9ab75902752a5d3dbaa82ee445d",
+      "transportation/distance_matrix.csv": "cf916422262d9d6e880599ad86c5686df6b141f8fa13948a99b107f3a605e1f2"
+    }
+  },
+  "呼和浩特": {
+    "folder": "hohhot",
+    "files": {
+      "attractions/attractions.csv": "4f8ff14b9b8bb923a996b1ecf6d69a869899cefc365bc57e54fd7a6c0977c360",
+      "locations/locations_coords.csv": "7bdf3057140c32cc1f209dd24da1d09ee440e044c12e782af05fb5e3fc153420",
+      "subway/subway.json": "f7444f6eebd20a4a6c0e4fe4c23a4666c607a46cb16e0947930f38d51ec6f4da",
+      "hotels/hotels.csv": "e2c57d797937c1287541b3d39dc8a796e2b115d89c3af4c2b68ba2840cee01ca",
+      "transportation/distance_matrix.csv": "0059eecd10ddf6937e118663163010a28a3215a60c0cdb3a5814a04c52bd4a6a"
+    }
+  },
+  "香港": {
+    "folder": "hong_kong",
+    "files": {
+      "attractions/attractions.csv": "3224adc896ca199bb0f72cb2f33c4f76182e9acc4542c14ea57deb82f1c73b7b",
+      "locations/locations_coords.csv": "ed776d7993cf09b6afa36cca2c26b8d7da5cd2e6d6dcec286b43cbd3ead18a32",
+      "subway/subway.json": "101c41d967e3774fed27b5814eae3196c7c1c9701e593950c23c72c929b2f9c4",
+      "hotels/hotels.csv": "39cf6d6f06550d0113d98d0fa908afb601a86a0a66a20a1477804b513ac065f1",
+      "transportation/distance_matrix.csv": "42c56d8492a346f27c41e8e2fe9b16930063958de1a94a16f4ac547a955140ce"
+    }
+  },
+  "济南": {
+    "folder": "jinan",
+    "files": {
+      "attractions/attractions.csv": "fbb6311c97deb53a187a2f0fc6d6be11cdc38328061a29b849eea7ee0bf47dd6",
+      "locations/locations_coords.csv": "b62a93732a78b2f15149cda2f3cb510eea0770fe0cba032ae627fdc2d1411c2f",
+      "subway/subway.json": "24d601d9f8c6e892a8054997898a1d412003da4b4912c0a1f2ac146e8bd39f30",
+      "hotels/hotels.csv": "8715a83f416d8e3168b6fa4f825fdcd88f665b82cdb391b0d8cd6ac0e24f564e",
+      "transportation/distance_matrix.csv": "d24dbc0a563ebccb93c4bd67b0b3b9228526855b827896db56b2c66c265e1716"
+    }
+  },
+  "昆明": {
+    "folder": "kunming",
+    "files": {
+      "attractions/attractions.csv": "73f4bfdb948637d9ae26fb5e7b6d0ff60a1b1101a50954832fac73572f5f05e6",
+      "locations/locations_coords.csv": "97dd527af5599faeba3bff28228ad42c6ec36c496ef7c40b34b41f41b4b75526",
+      "subway/subway.json": "2c5952fa39e8b6d7fd7876de368db976629b14e5d1f711562880a2fa2f751cc9",
+      "hotels/hotels.csv": "9ef4f926188c0e42336c9b64c527f5e7668085757d7283fd9a2a27ded8fb5843",
+      "transportation/distance_matrix.csv": "aa6ce1c4994ef52948bbca39fc6f26c05036621c36f18723c60b93ebbb71c054"
+    }
+  },
+  "拉萨": {
+    "folder": "lhasa",
+    "files": {
+      "attractions/attractions.csv": "04b85b5742952d5da9cefaf995fcd4b59bb81d7d53ef171ebc70f477319fa6b6",
+      "locations/locations_coords.csv": "effe08bfb974a77c3354083ff039d82d9003c884bdd684d51b3a4db8185d1df2",
+      "subway/subway.json": "9979990b01e70a9574301d74eec09b57fe89b706eee074de268d3fa9e1e460d7",
+      "hotels/hotels.csv": "e819539d617155b09f37cb8a77b66a611447510223cd443205a6e67adf43cd53",
+      "transportation/distance_matrix.csv": "71722f0c874e595f3c8e9046a54eb3d041df7fa6a9cae6fc4d55eadd95ccc77a"
+    }
+  },
+  "南昌": {
+    "folder": "nanchang",
+    "files": {
+      "attractions/attractions.csv": "6a0c42afe3cda2f92a7c5f3eeb32b154b5ef09ff08206f5a2692b854b03a028c",
+      "locations/locations_coords.csv": "ce81abe9741dd0093fdd0dde9274f793a246ba7ea57db84ca7ba4fb2c979f7e7",
+      "subway/subway.json": "dd528e4267676798fd15dcaa081efd8d2398225c75c7baee7c61f9d65835b522",
+      "hotels/hotels.csv": "e997709eadc54fcffe0aa98266150f3a1d90e059cd17aabb92111d5d59244be4",
+      "transportation/distance_matrix.csv": "d0e7cb408aeddad05eeeaecb5aaa5ef13c4ce25a8a5e5ab2e96dc5eb7eabe744"
+    }
+  },
+  "南京": {
+    "folder": "nanjing",
+    "files": {
+      "attractions/attractions.csv": "8d48876aef3caf66af23fb7cbde06de45bf8aad8e8105ecc62ad6e789ade231d",
+      "locations/locations_coords.csv": "70480f3613ad3d5a141d8b4c24cc3d57cb3d5e841767436c22425d50f8c7e257",
+      "subway/subway.json": "cda084745356457e815e4c9b7472ec5e9aa8cfcd423f3c25a29aed513c0be749",
+      "hotels/hotels.csv": "379dae188730401171a9368c55c24c8919032e9dc114246788cfc63b0fcd70bd",
+      "transportation/distance_matrix.csv": "5bae195126b730bb34e69140d6cf201c2be87f698ae4127a6de859e55a30a53d"
+    }
+  },
+  "南宁": {
+    "folder": "nanning",
+    "files": {
+      "attractions/attractions.csv": "6e656da77025b2c1cf4543e9f69ff47c93bba0e07f4fc5a5a9be2f9a227c00d6",
+      "locations/locations_coords.csv": "001f6ab1f7ee93b2d9ec61d2f14d3a56c5c70d9cd9af25ef9153265c05a40887",
+      "subway/subway.json": "0f9e2c7a9cbc36175a4472a18efafc806efb4297ab097e8fdbb7c5ffdff07786",
+      "hotels/hotels.csv": "45d8a0e51e2372bf9c88901a630b0304c2c32bb67751cb1d6ef6555cb25b5b86",
+      "transportation/distance_matrix.csv": "6560683518bf6f71d8e047812fd5764c9f4c3db29954fc0649c4a5579e2d98da"
+    }
+  },
+  "宁波": {
+    "folder": "ningbo",
+    "files": {
+      "attractions/attractions.csv": "ad939542eb1ecef55d1fabc52ec3f896478c74578a5f71092858f5ec048b1300",
+      "locations/locations_coords.csv": "9da6f3a68d7bd91633690e9cb5cc33f8105c201baa7b1f8a05c582fd0f3a1ff6",
+      "subway/subway.json": "9b2f2c5332250a0337880d4ecad3b59649cfff5a2cd5001b15ef9d1b527ec26b",
+      "hotels/hotels.csv": "3492099ae2dd944a8f864739b42efecb623c82f5db925c4fded85c9ebbbf13ff",
+      "transportation/distance_matrix.csv": "478f9185a8aaafffabdabdff13386c8233296dc451a0f741da1048f2df80ecf7"
+    }
+  },
+  "泉州": {
+    "folder": "quanzhou",
+    "files": {
+      "attractions/attractions.csv": "53043fc51c500f91727fb2d11ee8ee8fe05d92b737cf36063cb9e74c28c021d7",
+      "locations/locations_coords.csv": "e6d00ba7410c6109bdddad90c4acea9597fa7ef0c50a4f38b97eca05b8393e05",
+      "hotels/hotels.csv": "e51279951c060f933885f2b538d289cb538fb5e233a800109561ad6908b4f4d7",
+      "transportation/distance_matrix.csv": "23bf7f020fb3656e17f9ebda6457d5072dabd8005016bd5180aee8316136f8d4"
+    }
+  },
+  "三亚": {
+    "folder": "sanya",
+    "files": {
+      "attractions/attractions.csv": "9de4bee7c10ae10d328285959ee18174d9bf5f154c99b71aeb8e3e68ebc1a5a1",
+      "locations/locations_coords.csv": "b6b3e612d882007a2b4d10e0d3fb399238035e156a198c288dce5f618324e854",
+      "subway/subway.json": "a5332ee3dc122f58a7e94dc74da3e28edddf115fcbdc5da6b4957ccdcc0fcfcc",
+      "hotels/hotels.csv": "53f346f4d7c942b7d32b77f34a03ba59f431803774fb9d996c783562a9f9f9c0",
+      "transportation/distance_matrix.csv": "590eed8b5cd50df66aeef3bf6877a16e0464acd2e8c8797e8f40d0e8ad58a6d4"
+    }
+  },
+  "上海": {
+    "folder": "shanghai",
+    "files": {
+      "attractions/attractions.csv": "e7ac7cca516207c07efcb3d3282c780300478cf6075e883e362dd8f2edad66e0",
+      "locations/locations_coords.csv": "c2d3519f1fdb9bdcc8fb4c6a63ac64217924240f51f7a79934480ed043da0d0f",
+      "subway/subway.json": "bacb94a8f5e5b355e34d5a958be795e29fcdd69912b2dd0518e50288337e4040",
+      "hotels/hotels.csv": "9010fffb6323e6d421a9d5623fda2f877b9067faeb53e97a1b5f1db70f84a9ef",
+      "transportation/distance_matrix.csv": "2b4a0960bf62fd2942441f32922684daf0b99778b58979c6438609cb2baa6045"
+    }
+  },
+  "绍兴": {
+    "folder": "shaoxing",
+    "files": {
+      "attractions/attractions.csv": "97c6b49b83aea6b2f2ff9ad335519704e64cd56cf8d66945fabc0e1045bc409b",
+      "locations/locations_coords.csv": "e64713cadb7af6c9bff42e0819fad652cce20a5a66c6bdab3783469b0e90bdde",
+      "subway/subway.json": "00992088c037cf03ca8b8172af10dbd74878bbb5b9e0bc0aadf030df513e1d69",
+      "hotels/hotels.csv": "a6903f0e448ad57639850ddf74338e50da18506321714a8a04f5dd762ca28e89",
+      "transportation/distance_matrix.csv": "27a3adb71b32efcba7fb033f619274c57fafc8841d661e2d57dcc63cb2a23bc7"
+    }
+  },
+  "沈阳": {
+    "folder": "shenyang",
+    "files": {
+      "attractions/attractions.csv": "d835ddf8d9532ea252587c9578989dbdc711a930b1ec19da9abe85ebb6dc1344",
+      "locations/locations_coords.csv": "21aa3bd3b4254c3e92c7b56b20db771e38c6eed481da36a2c0ad4d9223f8506f",
+      "subway/subway.json": "6ee5740b52386368ff341a029e4adf57b664d6e20a3ff3787033acd713797079",
+      "hotels/hotels.csv": "3704e5ee1ee452ea6f163cfe3d3ff02e82debe08398307a9597b9e698674f4a2",
+      "transportation/distance_matrix.csv": "36c15d4abcd5f1ea023e304f195644f9a7d0913c72d8a40ee82237d79cef8e3e"
+    }
+  },
+  "深圳": {
+    "folder": "shenzhen",
+    "files": {
+      "attractions/attractions.csv": "cf01649b906eae4ad551c8a01d67374ae247e40eff3bcb041e806015262dfe1d",
+      "locations/locations_coords.csv": "9939aab7e2f5f893cc0cc2a3f5195b955958bdd5a3f36bed039d42e4d17b601e",
+      "subway/subway.json": "37a3b1c0383af55de02603204dc5b4446e0aa0746059764154e0189803123209",
+      "hotels/hotels.csv": "9945bdba8d9c97ae28cd22d117e994366b85e4667e81b24ffaafdd767119e9bd",
+      "transportation/distance_matrix.csv": "abaf4211e43d3718191af187ac6d52ffcbfac570b8689fc126766a831f3f0b19"
+    }
+  },
+  "石家庄": {
+    "folder": "shijiazhuang",
+    "files": {
+      "attractions/attractions.csv": "78f11c57bec5b961a5a782dd1bbeb0c5b3a917b28a19f64d7fdb2194e2733490",
+      "locations/locations_coords.csv": "f4204facfa2fb9279f637cc2159b2fdbdbc5e33dbe4007a5411333b0031f44b9",
+      "subway/subway.json": "f2cdf2bd6012817bbda972f4a96029e1b8c704c8730a79f8d7575d709c076cb4",
+      "hotels/hotels.csv": "67f432f60ea7e8dedc1ae10a4eef22b65d6c1280ec96201c488082176cc0664e",
+      "transportation/distance_matrix.csv": "f00c9151dbbfdf4bbbda88158c187f4f218be0342b22a4e10806bcf7b22f4046"
+    }
+  },
+  "苏州": {
+    "folder": "suzhou",
+    "files": {
+      "attractions/attractions.csv": "40e3e5d653796694c7cda1f86e5a8584fda8ed679c075fede1022ce05a74b494",
+      "locations/locations_coords.csv": "b0529b8126e821710e69734da956ebbc907791478e3323a63b80c85dc7f94847",
+      "subway/subway.json": "8038d9ac5008e33e122af3b9895c07791690b5136a723a89bdfa43c1cee10b2e",
+      "hotels/hotels.csv": "b5782fa0efce1926b9bf1fcf5e954cdda98f1ba237899954e18d792800e874ac",
+      "transportation/distance_matrix.csv": "b50979d1befe13a5706acc4f7bad0ec3596294bd569c8c0379eb11eb1fa7478c"
+    }
+  },
+  "太原": {
+    "folder": "taiyuan",
+    "files": {
+      "attractions/attractions.csv": "69c96d64c280f355aec8ff69135eb6774a16f39a0491dfc920effde5d9177694",
+      "locations/locations_coords.csv": "ce0863beec75f198a369ea35099496567b16d8b5b3e2cdbf66b06fdec54c3448",
+      "subway/subway.json": "593f8b42d7c43590c77e6ce38dfc8dd2264fe23d409392d423150a2eac3daea8",
+      "hotels/hotels.csv": "7858dc3a946c7d92187f2a07f47c10bf10009fb69f4fa512bc0475523b17e29c",
+      "transportation/distance_matrix.csv": "0620982bc118e56e8d24b26b8442dfd39a4ca5b7667d25512071d5c71fcef197"
+    }
+  },
+  "天津": {
+    "folder": "tianjin",
+    "files": {
+      "attractions/attractions.csv": "c7771449e4f4d04d88dca2d297fdd193ee2001af9e9e4279c4f5fe85b6d16ad1",
+      "locations/locations_coords.csv": "b289d6f13d1c82790e21767dc47296020d7657587098c4d718528e4d74dce47b",
+      "subway/subway.json": "1a0cbc2f31145c1b4d8c5083a283f078515babe916ea92e186df713410900a8b",
+      "hotels/hotels.csv": "ddeb5b17607dc563418c45416a0425e04bece3e583547732389ddbbfb37d92ed",
+      "transportation/distance_matrix.csv": "86028e3bf3914b98cf1cb252b601cef39960018caa9bd979ef57cc9ed153b526"
+    }
+  },
+  "乌鲁木齐": {
+    "folder": "urumqi",
+    "files": {
+      "attractions/attractions.csv": "9d86a096cabe979d432683ce580d54bc4c1cf54ae8beb7b393532ab3713494bd",
+      "locations/locations_coords.csv": "e0b74dde27cdfc7693d52796f1a51c4d1a72deb5869269e3b731612434883b54",
+      "subway/subway.json": "0e7b9b9d46dad5c156c8a1961042a1603cc8ecda471fd32e51436dcdf620a610",
+      "hotels/hotels.csv": "3227802f4f71a24f1f0336ca4f4fb74422da941a98137b5896bc1896a438f471",
+      "transportation/distance_matrix.csv": "10643e3d9aee3a9f1987e320848bd131387d6e2752ebb0c92f76ea5abd5fe592"
+    }
+  },
+  "武汉": {
+    "folder": "wuhan",
+    "files": {
+      "attractions/attractions.csv": "ce9c00bcd8002385bfd9d2e573c55a52e0b0ab27c234da2a7809378f81b68a2e",
+      "locations/locations_coords.csv": "ac3587985fc3d91a0d3f8867892e44cbb72d89a60ad0ebeb175a3ae719b0fb40",
+      "subway/subway.json": "e2949e9be22c5eefc8f64206df4545b63cdaca756e47346e1ca352e6f3feb551",
+      "hotels/hotels.csv": "01da8e3dd93426210dff264d01b5d739c5c9cd699b10d7169b05e54f00cd1c5f",
+      "transportation/distance_matrix.csv": "c3233b949145e5e3c12bd75c608f3c70fb13d8590e0be744b132cf5cbeb3114a"
+    }
+  },
+  "西安": {
+    "folder": "xi_an",
+    "files": {
+      "attractions/attractions.csv": "f820127a6319c747621a9ab979de9971a0c4090314b8618fb871539f9674425c",
+      "locations/locations_coords.csv": "ccaa79fbb9737fff16934df7254af426ccc5fbadb3bc0faf2bbe53d46350c913",
+      "subway/subway.json": "9af8b9c4d3812c801883d03af494d9872383d5bb79d9b6a032bd66aaf6e06b9a",
+      "hotels/hotels.csv": "0cda69a2062565ab0e6796ce0fc7254ef6c5b14cb036f6aadbabd6625177f31e",
+      "transportation/distance_matrix.csv": "18355c8096596bc83554844e06459b72633d1fbb4a04ea0e6a9ed313fedced3f"
+    }
+  },
+  "厦门": {
+    "folder": "xiamen",
+    "files": {
+      "attractions/attractions.csv": "b88d1dda41c3af8d3afaf3489c53574ded5b5ff88984b95e089f01530ab33e24",
+      "locations/locations_coords.csv": "2d6081fcc0407cb65b4a3fdd180e0a0e3c69b0d95dcafff2ca46d74c3a79c672",
+      "subway/subway.json": "38fbc8ddb249ad4700301d8c1cac5aeb23ea867a9705b7f2f3b8d1d13373d6a0",
+      "hotels/hotels.csv": "2ee271a0dd41125519247586e2c0272afab0251cddc6006412607aa91d90cc64",
+      "transportation/distance_matrix.csv": "557ca3563bbd6768be3977d8f8587d4cccba4f63e822e65de7ec341fd437d59c"
+    }
+  },
+  "西宁": {
+    "folder": "xining",
+    "files": {
+      "attractions/attractions.csv": "7226d1cfeb3b33eeea36a7a801486dc8159c6a697ed96550f2412589020328ae",
+      "locations/locations_coords.csv": "a97479989bd164dd3a602c7d784f8081d5b554ee913963211ae7e7e80d11ef02",
+      "subway/subway.json": "134e9264f359be4c745c68c09f1e0e16cc16b82f2bab5f88f156ec5acecc11b8",
+      "hotels/hotels.csv": "530751cef8c025b4a8182b164e85175d0a9d4d610ad6498c36f8f6297e109acd",
+      "transportation/distance_matrix.csv": "6f8d05295d507b41d16994825c0672fe12c5d809477b8beeae3bfbc664a6af92"
+    }
+  },
+  "郑州": {
+    "folder": "zhengzhou",
+    "files": {
+      "attractions/attractions.csv": "78a143ea42e4e72dc1f8f94abf3674a283dcc273e2cd9827b98dbdcad9c5d3cb",
+      "locations/locations_coords.csv": "09e4b71e945923e9fe050798f335ffd420a61a51333fe2bd39a603e5326a7f20",
+      "subway/subway.json": "4a598890fe8965f8343e976e0de09e88920d8eea237ed2ad9792676e26d2e8fc",
+      "hotels/hotels.csv": "c38fa98820cf5e33eecd7abce66b59bfc82c3dae472bb02fb459a199fd2e05fc",
+      "transportation/distance_matrix.csv": "5b2797649b5e5ccdb61481249ab4dd7df8ea45c00fe6fc699a6168073dc0bb13"
+    }
+  },
+  "珠海": {
+    "folder": "zhuhai",
+    "files": {
+      "attractions/attractions.csv": "cae961221548269f0212ea4148d382127e6a91f01c9ccdad1b22b6d6d67b35be",
+      "locations/locations_coords.csv": "7d4b3476cdca25920b8c471eb6e22959487b5948802860c3a849ec3dc2762c2c",
+      "hotels/hotels.csv": "2e0f8473559738e4b75322ab4ced20fefdd42c8fcef04f9941eda4cf01304177",
+      "transportation/distance_matrix.csv": "2916b284024b46b0c9094b6484f9d1121bc4c51a3f25cae997b30c0ed0b05b7c"
+    }
+  }
+}
