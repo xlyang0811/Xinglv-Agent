@@ -21,6 +21,7 @@ def read_index(name):
     raise ValueError("当前目的地暂时无法加载，请稍后再试。")
 
 CITIES=read_index("cities.json")
+NAMES=json.loads((ROOT/"names.json").read_text(encoding="utf8"))
 ALIASES={"大熊猫培养基地":"熊猫基地","熊猫培养基地":"熊猫基地","大熊猫繁育基地":"熊猫基地","大熊猫培育基地":"熊猫基地","成都大熊猫繁育研究基地":"熊猫基地","大熊猫繁育研究基地":"熊猫基地","大熊猫基地":"熊猫基地",
  "金沙遗址":"金沙遗址博物馆","金沙博物馆":"金沙遗址博物馆","成都杜甫草堂博物馆":"杜甫草堂","成都武侯祠博物馆":"武侯祠",
  "锦里古街":"锦里","都江堰景区":"都江堰","青城山景区":"青城山","四川省博物馆":"四川博物院",
@@ -141,7 +142,7 @@ def catalog(city):
     matrix={(names[a],names[b]):(m,t,c) for a,b,m,t,c in data["edges"]}
     # 在道路矩阵完成编号后追加酒店，酒店只作交通端点。
     folder=cfg["folder"]
-    aliases={}
+    aliases={en:zh for zh,en in NAMES.get(city,{}).get("hotels",{}).items()}
     for file in (DATA/"hotel_cn").glob(folder+"[0-9]*.json"):
         aliases.update(json.loads(file.read_text(encoding="utf8")))
     table=DATA/"database"/"en"/folder/"hotels/hotels.csv"
@@ -156,6 +157,29 @@ def catalog(city):
                 price=round(float(row["price"])) if row["price"].replace(".","",1).isdigit() else 0,
                 address=row["address"],location=row["longitude"]+","+row["latitude"])
     return points,matrix,data["lines"]
+
+def localize_saved_hotel(trip):
+    """兼容已经选过英文酒店的行程。同步名称，不改变坐标、停留时间或费用。"""
+    policy=trip["constraints"]
+    old=policy.get("lodging")
+    city=trip["needs"]["city"]
+    # 浏览历史列表时无需为已本地化的行程加载整座城市的交通矩阵。
+    if not old or old not in NAMES.get(city,{}).get("hotels",{}).values():return
+    points=catalog(city)[0]
+    if old in points:return
+    new=next((k for k,v in points.items() if v.get("hotel")==old),None)
+    if not new:return
+    policy["lodging"]=new
+    for day in trip["days"]:
+        for stop in day["stops"]:
+            if stop.get("hotel")==old:stop["name"]=new
+        for leg in day["legs"]:
+            for key in ("source","target"):
+                if leg[key]==old:leg[key]=new
+        for row in day["timeline"]:
+            if "→" in row["label"]:row["label"]=row["label"].replace(old,new)
+    for day,modes in policy.get("travel_modes",{}).items():
+        policy["travel_modes"][day]={k.replace(old,new):v for k,v in modes.items()}
 
 def match_hotel(city,word):
     def clean(value):

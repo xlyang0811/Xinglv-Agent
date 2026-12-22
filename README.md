@@ -41,7 +41,7 @@
 
 ![住宿推荐，比较三家酒店的每日往返时间及参考房价](assets/hotels.png)
 
-选择 **Ji Hotel Chengdu Kuanzhai Alley**，点击「同意提前并选这家」。三天都加上了酒店往返段，11 个景点的顺序和停留时长保留。第一天 08:00 出发，16:57 结束青羊宫游览，晚餐后于 19:30 回到酒店。
+选择 **全季酒店（成都宽窄巷子店）**，点击「同意提前并选这家」。三天都加上了酒店往返段，11 个景点的顺序和停留时长保留。第一天 08:00 出发，16:57 结束青羊宫游览，晚餐后于 19:30 回到酒店。
 
 ![选择酒店后的地图和时间轴，展开首段交通查看出发时间、距离和预计耗时](assets/route.png)
 
@@ -115,11 +115,12 @@ Xinglv-Agent/
 │   ├── index.html             # 页面入口
 │   ├── main.tsx               # 行程工作台、地图和编辑交互
 │   ├── style.css              # 页面样式
+│   ├── public/photos.json     # 按城市和景点名称匹配图片与出处
 │   ├── package.json           # 前端依赖与构建命令
 │   └── vite.config.js         # 构建配置
 ├── prepare.py                 # 获取、校验城市文件并生成索引
 ├── cities.json                # 城市文件清单与校验值
-├── names.json                 # 部分景点的中文名称映射
+├── names.json                 # 景点和酒店的中英文名称映射
 ├── .env.example               # 后端配置模板
 ├── requirements.txt           # Python 依赖
 ├── test_planner.py            # 规划流程回归测试
@@ -178,12 +179,14 @@ npm --prefix web run build
 - 行程基于已初始化城市的数据快照。部分地点和酒店沿用英文名。交通时间来自已有路线、地铁网络计算或距离估算，逐段向上取整到分钟。地图连线表示访问顺序，不提供实时路况或导航。
 - 开放时间、票价、房价及预算仅供规划参考，出行前请核实临时闭馆、预约与实时房态。用户明确设置的首日时间窗或抵达站会限制酒店备选方案。
 - 应用面向本机单用户。行程与确认状态写入 `.local/`。截图在本机识别，确认后的文字、需求和相关行程信息可能发送到配置的模型服务。请勿输入敏感信息。
-- 攻略检索、底图和首页背景依赖外部网络。攻略不可用时仍可依据城市索引排程。
+- 攻略检索、底图、景点照片和首页背景依赖外部网络。攻略不可用时仍可依据城市索引排程。照片未收录或加载失败时显示分类图标。
 
 ## 项目来源
 
 参考 [yichunfu5-prog/travel-agent](https://github.com/yichunfu5-prog/travel-agent) 框架进行二次开发。
 
 城市数据来自 [Trip+ Database](https://huggingface.co/datasets/Junle-cs/trip-plus-database)，仓库仅提供准备脚本与映射，不附原始数据库。地图数据 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)，首页背景来自 [Unsplash](https://images.unsplash.com/photo-1470770841072-f978cf4d019e)。
+
+景点卡片引用[携程旅行](https://you.ctrip.com/sight/chengdu104.html)的公开图片链接，点击照片可查看来源。案例中的酒店中文名可对照[全季酒店（成都宽窄巷子店）](https://m.ctrip.com/html5/hotel/hoteldetail/77389013.html)、[成都天府丽都喜来登饭店](https://www.marriott.com/en-us/hotels/ctuls-sheraton-chengdu-lido-hotel/overview/)和[悦蓝里S酒店（成都宽窄巷子店）](https://m.ctrip.com/html5/hotel/hoteldetail/116726550.html)核对。
 
 上游代码与数据的再分发许可未明确，本仓库不附上游源码包。第三方内容的使用和再分发须遵守各自的授权条件。

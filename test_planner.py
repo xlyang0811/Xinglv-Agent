@@ -93,3 +93,20 @@ class PlannerFlowTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_decline(self):
         await self.run_review(False)
+
+    def test_hotel_names_in_saved_route(self):
+        from planner.sources import match_hotel,localize_saved_hotel
+        en="Ji Hotel Chengdu Kuanzhai Alley"
+        zh="全季酒店（成都宽窄巷子店）"
+        self.assertEqual(match_hotel("成都",en),zh)
+        self.assertEqual(match_hotel("成都","全季酒店成都宽窄巷子店"),zh)
+        day=dict(stops=[dict(hotel=en,name=en)],legs=[dict(source=en,target="熊猫基地")],
+                 timeline=[dict(label=en+" → 熊猫基地",start=480,end=537)])
+        policy=dict(lodging=en,travel_modes={"1":{en+"→熊猫基地":"driving"}})
+        trip=dict(needs=dict(city="成都"),constraints=policy,days=[day])
+        localize_saved_hotel(trip)
+        self.assertEqual(policy["lodging"],zh)
+        self.assertEqual(day["stops"][0]["name"],zh)
+        self.assertEqual(day["legs"][0]["source"],zh)
+        self.assertEqual(day["timeline"][0],dict(label=zh+" → 熊猫基地",start=480,end=537))
+        self.assertEqual(policy["travel_modes"]["1"][zh+"→熊猫基地"],"driving")

@@ -105,7 +105,7 @@ const descriptions = {
   其他: "抵达前确认开放时间与入口",
 };
 function Photo({ city, name, kind, source = false }: any) {
-  const [failed, set] = useState(false);
+  const [failed, set] = useState("");
   const item = pic(city, name);
   const Icon =
     {
@@ -115,7 +115,7 @@ function Photo({ city, name, kind, source = false }: any) {
       人文: Landmark,
       自然: Trees,
     }[kind] || Mountain;
-  if (!item || failed)
+  if (!item || failed === item[0])
     return (
       <div className="illustration">
         <Icon size={38} strokeWidth={1.35} />
@@ -125,7 +125,7 @@ function Photo({ city, name, kind, source = false }: any) {
     <img
       alt={name}
       src={item[0]}
-      onError={() => set(true)}
+      onError={() => set(item[0])}
       referrerPolicy="no-referrer"
     />
   );

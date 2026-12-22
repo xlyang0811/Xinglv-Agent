@@ -6,7 +6,7 @@ from fastapi.responses import StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 from planner import workspace as ws
-from planner.sources import route
+from planner.sources import route,localize_saved_hotel
 from planner.product import recommend_hotels
 from engine import Needs
 from planner.ocr import extract
@@ -25,6 +25,7 @@ def load(key):
         if path.is_file():
             doc=json.loads(path.read_text(encoding="utf8"))
             if doc.get("history") and not doc.get("demo") and doc["history"][-1].get("product"):
+                for trip in doc["history"]:localize_saved_hotel(trip)
                 return doc
     raise HTTPException(404,"未找到旅行")
 
